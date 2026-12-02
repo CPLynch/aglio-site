@@ -24,7 +24,7 @@
 <section>
   <div class="wrap prose">
     <h1>Privacy policy</h1>
-    <p class="muted">Last updated: 28 November 2026. Aglio is made by Barton Studio Ltd, a company registered in England and Wales (company number 17560586; registered office 92 Barton Road, Comberton, Cambridge CB23 7BS), which is the data controller. Questions to <a href="mailto:hello@aglio.app">hello@aglio.app</a>.</p>
+    <p class="muted">Last updated: 30 November 2026. Aglio is made by Barton Studio Ltd, a company registered in England and Wales (company number 17560586; registered office 92 Barton Road, Comberton, Cambridge CB23 7BS), which is the data controller. Questions to <a href="mailto:hello@aglio.app">hello@aglio.app</a>.</p>
 
     <h2>The short version</h2>
     <ul>
@@ -53,16 +53,21 @@
     <h3>Error reports</h3>
     <p>If something goes wrong in the app or on the server, a report is sent to Sentry (error monitoring) with the error, the app version and the device model. Reports don't include your recipes, lists or account email. The app sends at most one report of each kind a day. Sentry also counts the app's sessions for each version, under a random identifier for the app on your phone rather than your account, to show how many end in a crash.</p>
 
+    <h3>Reports and feedback</h3>
+    <p>If you tell Aglio that one of its recipes, or the product picked for an ingredient, is wrong, Aglio keeps what you chose and anything you typed, with the recipe or product it was about, the version of the app, and which household sent it. The household is kept so that two households saying the same thing counts for more than one saying it twice, and so that no household can send more than a few a day. Reports are read at Aglio to put recipes and picks right. They aren't shown to other households and aren't sent to Anthropic.</p>
+    <p>If you send feedback from the Account page, Aglio keeps what you wrote, the version of the app, which household it came from and which account sent it, so that it can be answered at the email address you sign in with, and sends it on to Aglio's own email inbox. Feedback is read at Aglio. It isn't shown to other households and isn't sent to Anthropic.</p>
+
     <h2>Where it goes</h2>
     <ul>
       <li><strong>Supabase</strong> hosts Aglio's database, file storage and server functions, in Ireland. Your household's data lives here.</li>
       <li><strong>Anthropic</strong> provides the AI that reads recipes, understands preferences and picks products. Aglio sends it the recipe text or photos you import, your preferences text, and product names and prices to choose between. Anthropic processes these to answer and, under its commercial terms, doesn't use them to train its models.</li>
       <li><strong>Google</strong> provides sign-in and, for Aglio Plus, Google Play billing.</li>
       <li><strong>Sentry</strong> receives error reports, as above, and keeps them in Germany.</li>
+      <li><strong>Resend</strong> (Plus Five Five, Inc.) sends feedback from the app on to Aglio's email inbox. Aglio sends it what you wrote and the email address you sign in with, so that a reply reaches you, and nothing else.</li>
       <li><strong>Your supermarket</strong> (Tesco, Sainsbury's, Asda, Morrisons or Waitrose) is where product searches run and your basket is filled. Searches and the basket go to the supermarket from your phone, through its website, under your own supermarket account; the supermarket's own privacy policy covers what it does with them. Aglio's server keeps which product was chosen for which ingredient, so that choice can be shared with other households, but not what you bought or when.</li>
     </ul>
     <p>Aglio doesn't share your data with anyone else, doesn't sell it, and doesn't use it for advertising.</p>
-    <p>Anthropic is a US company and may read what's sent to it in the United States. That transfer is made under the safeguards UK data protection law requires, which are set out in Anthropic's data processing terms.</p>
+    <p>Anthropic and Resend are US companies and may read what's sent to them in the United States. Those transfers are made under the safeguards UK data protection law requires, which are set out in each company's data processing terms.</p>
 
     <h2>Shared product picks</h2>
     <p>When Aglio AI picks a supermarket product for an ingredient, that pick (the ingredient, the supermarket, the product's name and link) is kept and reused for every household, so the same question needn't be asked twice. These picks don't include who asked.</p>
@@ -71,10 +76,10 @@
     <p>Inviting someone to your household shares your recipe book, plans, shopping list, preferences and favourites with them, and theirs with you, and shows each of you the other's name and whether they pay for Plus. Anyone can leave from the Account page, taking the recipes they added. The household's owner can remove a member.</p>
 
     <h2>Keeping and deleting</h2>
-    <p>Your data is kept while you have an account. <strong>Delete account</strong> on the Account page (or <a href="/delete-account.html">a request by email</a>) removes your account, and your household's recipes, plans, lists, preferences and photos if you were its only member; if others remain, the household's shared data stays with them and your membership is removed. Deleting your account stops an Aglio Plus subscription you pay for from renewing. One thing stays for a while: the hashes kept for the free fortnight, with when that fortnight ran, the days added to it and when the free basket fill was last used, and nothing else of the household. They're kept for a year after the fortnight ended (or after the account was deleted, if that's later), so that it isn't had again by deleting the account and signing in again, and then removed. A household that never had its free fortnight leaves nothing. Your Aglio AI usage counts from the last 31 days are kept with the same hashes, so that the allowances aren't had again the same way; counts older than 31 days are no longer used and are cleared out. Error reports are kept by Sentry for 90 days. Backups of the database are kept for up to 90 days and then removed.</p>
+    <p>Your data is kept while you have an account. <strong>Delete account</strong> on the Account page (or <a href="/delete-account.html">a request by email</a>) removes your account, and your household's recipes, plans, lists, preferences, photos and reports that something is wrong if you were its only member; if others remain, the household's shared data stays with them and your membership is removed. Feedback you sent is removed from Aglio's database with your account either way; the copy sent on to Aglio's inbox stays there, like any email you send to Aglio. Deleting your account stops an Aglio Plus subscription you pay for from renewing. One thing stays for a while: the hashes kept for the free fortnight, with when that fortnight ran, the days added to it and when the free basket fill was last used, and nothing else of the household. They're kept for a year after the fortnight ended (or after the account was deleted, if that's later), so that it isn't had again by deleting the account and signing in again, and then removed. A household that never had its free fortnight leaves nothing. Your Aglio AI usage counts from the last 31 days are kept with the same hashes, so that the allowances aren't had again the same way; counts older than 31 days are no longer used and are cleared out. Error reports are kept by Sentry for 90 days. Backups of the database are kept for up to 90 days and then removed.</p>
 
     <h2>The legal basis</h2>
-    <p>Aglio uses your account, your household's data and your subscription to provide the app you've signed up for, which is the contract between you and Aglio. It keeps usage counts, error reports and the hashes described above because it has a legitimate interest in keeping the app working, improving it, and making sure its free periods and allowances are had once.</p>
+    <p>Aglio uses your account, your household's data and your subscription to provide the app you've signed up for, which is the contract between you and Aglio. It keeps usage counts, error reports, reports that something is wrong, feedback and the hashes described above because it has a legitimate interest in keeping the app working, improving it, and making sure its free periods and allowances are had once.</p>
 
     <h2>Your rights</h2>
     <p>Under UK data protection law you can ask for a copy of your data, have it corrected or deleted, or object to how it's used. Most of this you can do in the app; for anything else, email <a href="mailto:hello@aglio.app">hello@aglio.app</a>. You can also complain to the Information Commissioner's Office (ico.org.uk).</p>
